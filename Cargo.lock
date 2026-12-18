@@ -588,7 +588,7 @@ dependencies = [
 
 [[package]]
 name = "demix"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "candle-core",
@@ -605,7 +605,7 @@ dependencies = [
 
 [[package]]
 name = "demix-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "axum",
